@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "682184668360",
+    "project_id": "portofolio-248bc",
+    "storage_bucket": "portofolio-248bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:682184668360:android:a0eaae276f7a115b50a1fd",
+        "android_client_info": {
+          "package_name": "com.abdul.codelab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqs4qR1aa8ikNZUu6rndRLyFTG0SJNUp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
